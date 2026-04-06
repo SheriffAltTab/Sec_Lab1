@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Головне меню</h1>
+<p>Поточний користувач: <strong>{{ username }}</strong></p>
+
+<section class="card">
+  {% if is_admin %}
+    <h2>Режим адміністратора</h2>
+    <ul>
+      <li>Зміна пароля адміністратора</li>
+      <li>Перегляд параметрів облікових записів</li>
+      <li>Додавання нового користувача з порожнім паролем</li>
+      <li>Блокування/розблокування користувачів</li>
+      <li>Вмикання/вимикання обмежень на пароль</li>
+    </ul>
+    <a class="btn" href="{{ url_for('users_list') }}">Керування користувачами</a>
+  {% else %}
+    <h2>Режим звичайного користувача</h2>
+    <p>Доступні тільки: зміна пароля і завершення роботи.</p>
+  {% endif %}
+</section>
+
+<section class="card">
+  <a class="btn" href="{{ url_for('change_password') }}">Змінити пароль</a>
+  <a class="btn secondary" href="{{ url_for('logout') }}">Завершити роботу</a>
+</section>
+{% endblock %}
