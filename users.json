@@ -11,14 +11,19 @@
       "password_restrictions_enabled": true
     },
     "2": {
+      "password_hash": "57a5ac037e14924e21e04ecdada11c071bd7ae3e2cb3925da549023b408a4a42",
+      "blocked": false,
+      "password_restrictions_enabled": false
+    },
+    "3": {
       "password_hash": "",
       "blocked": true,
       "password_restrictions_enabled": true
     },
-    "3": {
+    "4": {
       "password_hash": "",
       "blocked": false,
-      "password_restrictions_enabled": false
+      "password_restrictions_enabled": true
     }
   }
 }
